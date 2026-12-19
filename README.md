@@ -92,6 +92,45 @@ The dashboard contains seven sections:
 - Historical data validation does not independently authenticate every observation against original KNBS publications.
 - Forecast performance should be interpreted in light of the available historical sample and model uncertainty.
 
+📊 Dashboard Preview
+Explore the live application: Open Kenya Inflation Intelligence
+Executive Overview
+Executive Overview
+Historical Inflation
+Historical Inflation
+Forecast Analytics
+Forecast Analytics
+Economic Drivers
+Economic Drivers
+Commodity Prices
+Commodity Prices
+📊 Dashboard Preview
+Explore the live application: Open Kenya Inflation Intelligence
+Executive Overview
+Executive Overview
+Historical Inflation
+Historical Inflation
+Forecast Analytics
+Forecast Analytics
+Economic Drivers
+Economic Drivers
+Commodity Prices
+Commodity Prices
+📊 Dashboard Preview
+Explore the live application: Open Kenya Inflation Intelligence
+Executive Overview
+Executive Overview
+Historical Inflation
+Historical Inflation
+Forecast Analytics
+Forecast Analytics
+Economic Drivers
+Economic Drivers
+Commodity Prices
+Commodity Prices
+
+Screenshots from the live Kenya Inflation Intelligence System.
+
 ## 10. Author
 
 **By Sir Silvester Ochieng Opondo**  
