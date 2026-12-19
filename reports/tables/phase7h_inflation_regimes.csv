@@ -1,0 +1,2 @@
+Regime,Start_Date,End_Date,Observations,Mean_Monthly_Inflation_percent,Median_Monthly_Inflation_percent,Standard_Deviation_percent,Minimum_percent,Maximum_percent,SSE
+1,2019-03-01,2026-11-01,93,0.4958127099240808,0.4225150386708787,0.3802505947059609,-0.3038674033149169,1.6896953554186744,13.302327359229803

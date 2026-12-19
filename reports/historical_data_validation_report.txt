@@ -1,0 +1,37 @@
+KENYA INFLATION INTELLIGENCE SYSTEM
+PHASE 7A: HISTORICAL DATA PREPARATION
+=================================================================
+
+Total observations: 94
+Start date: 2019-02-01
+End date: 2026-11-01
+Validation checks passed: 9
+Validation checks failed: 0
+
+VALIDATION RESULTS
+                             Check Status                                                                                  Details
+        Expected observation count   PASS                                                              Found 94 rows; expected 94.
+           Monthly date continuity   PASS                                                 Missing months: 0; unexpected months: 0.
+                No duplicate dates   PASS                                                                      Duplicate dates: 0.
+                  No missing dates   PASS                                                                  Missing date values: 0.
+       No missing CPI index values   PASS                                                                   Missing CPI values: 0.
+         Positive CPI index values   PASS                                                       CPI index values must be positive.
+Single national overall CPI series   PASS                                       Checks consistency of series, category and region.
+     Monthly inflation calculation   PASS         Downloaded monthly changes compared with percentage changes calculated from CPI.
+      Annual inflation calculation   PASS Downloaded annual changes compared with 12-month percentage changes calculated from CPI.
+
+DESCRIPTIVE STATISTICS
+       overall_cpi  monthly_change_pct  annual_inflation_yoy_pct
+count    94.000000           93.000000                 82.000000
+mean    128.027191            0.495813                  5.908419
+std      16.943314            0.380251                  1.694000
+min     100.000000           -0.303867                  2.728403
+25%     112.775000            0.226449                  4.500412
+50%     129.140000            0.422515                  5.785570
+75%     141.447500            0.720905                  6.838619
+max     158.298000            1.689695                  9.591155
+
+IMPORTANT DATA LIMITATION
+Structural and arithmetic checks do not independently verify the historical figures against every original KNBS publication. Source-level verification is still required before final research conclusions.
+
+By Sir Silvester Ochieng

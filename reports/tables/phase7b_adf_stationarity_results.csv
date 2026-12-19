@@ -1,0 +1,5 @@
+Series,ADF Statistic,P-value,Lags Used,Observations,Critical Value 1%,Critical Value 5%,Critical Value 10%,Conclusion
+CPI Index Level,0.8248666012257545,0.9920271407444835,2,91,-3.50434289821397,-2.8938659630479413,-2.5840147047458037,Fail to reject unit-root null: non-stationarity remains plausible.
+First Difference of CPI,-6.522839496233171,1.0318866631217851e-08,1,91,-3.50434289821397,-2.8938659630479413,-2.5840147047458037,Reject unit-root null: evidence of stationarity.
+Annual Inflation,-2.052571547984855,0.26400819678199827,3,78,-3.517113604831504,-2.8993754262546574,-2.5869547797501644,Fail to reject unit-root null: non-stationarity remains plausible.
+Monthly Inflation,-6.339501328952826,2.7771605086035263e-08,1,91,-3.50434289821397,-2.8938659630479413,-2.5840147047458037,Reject unit-root null: evidence of stationarity.

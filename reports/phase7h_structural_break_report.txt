@@ -1,0 +1,75 @@
+===========================================================================
+PHASE 7H: STRUCTURAL BREAK AND INFLATION REGIME REPORT
+===========================================================================
+
+PROJECT: KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+AUTHOR: By Sir Silvester Ochieng
+
+1. DATA OVERVIEW
+---------------------------------------------------------------------------
+Observations: 94
+Start date: February 2019
+End date: November 2026
+Latest CPI: 158.298
+Mean monthly inflation: 0.4958%
+
+2. STRUCTURAL BREAK SEGMENTATION
+---------------------------------------------------------------------------
+Method: Dynamic-programming segmentation of monthly inflation into constant-mean regimes.
+Minimum regime length: 12 months.
+Maximum candidate breaks: 3.
+BIC-selected number of breaks: 0.
+
+Important: These are estimated mean-shift break dates. They are conditional on the segmentation method, minimum segment length and candidate break limit. They are not automatically statistically significant causal events.
+
+SELECTED REGIMES
+Regime 1: March 2019 to November 2026; observations=93; mean monthly inflation=0.4958%.
+
+3. CUSUM PARAMETER STABILITY
+---------------------------------------------------------------------------
+CUSUM statistic: 0.645063
+P-value: 0.799616
+The CUSUM test does not reject parameter stability at the 5% level.
+
+The CUSUM test was applied to residuals from a linear trend model of monthly inflation. It assesses parameter stability in that specified model; it does not identify the cause or exact date of a change.
+
+4. ZIVOT-ANDREWS TEST
+---------------------------------------------------------------------------
+Test statistic: -3.993410
+P-value: 0.507859
+Estimated break date: March 2022
+Selected lags: 12
+The Zivot-Andrews test does not reject the unit-root null at the 5% level.
+
+The Zivot-Andrews test allows one endogenous break under its alternative hypothesis. Its estimated date is not necessarily the same as the multiple mean-shift break dates identified by segmentation.
+
+5. ADF AND KPSS COMPARISON
+---------------------------------------------------------------------------
+CPI Level: ADF p-value=0.992027; KPSS p-value=0.010000.
+Monthly Inflation: ADF p-value=0.000000; KPSS p-value=0.100000.
+Annual Inflation: ADF p-value=0.264008; KPSS p-value=0.100000.
+
+ADF and KPSS have different null hypotheses. Interpret them together and avoid treating one test as conclusive evidence on its own.
+
+6. ECONOMIC INTERPRETATION
+---------------------------------------------------------------------------
+The BIC procedure selected one regime. The selected mean-shift model did not identify an additional break under the tested settings.
+
+These results describe statistical patterns in the historical CPI series. They do not establish that a specific policy, event or commodity caused the changes.
+
+7. LIMITATIONS
+---------------------------------------------------------------------------
+- Mean-shift segmentation assumes a constant mean within each estimated regime.
+- Break dates depend on minimum segment length and maximum candidate breaks.
+- BIC selects a preferred segmentation; it is not a formal confidence interval for break dates.
+- CUSUM results depend on the chosen linear trend model.
+- Zivot-Andrews allows one break, not multiple breaks.
+- Monthly CPI inflation is not identical to annual headline inflation.
+- Structural breaks do not prove economic causation.
+- Historical source values should remain subject to verification against original KNBS publications.
+
+8. RECOMMENDED NEXT STEP
+---------------------------------------------------------------------------
+Compare expanding-window and rolling-window forecasting models. Investigate whether forecasting performance changes across the detected historical regimes. Consider a regime-aware or intervention model only if supported by additional evidence.
+
+By Sir Silvester Ochieng

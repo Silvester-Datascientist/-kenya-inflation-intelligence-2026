@@ -1,0 +1,5 @@
+Series,KPSS Statistic,P-value,Lags Used,Critical Value 5%,Conclusion
+CPI Index Level,1.6711178857183886,0.01,5,0.463,Reject stationarity null: evidence of non-stationarity.
+First Difference of CPI,0.11393183944712194,0.1,2,0.463,Fail to reject stationarity null.
+Annual Inflation,0.27256481281798695,0.1,5,0.463,Fail to reject stationarity null.
+Monthly Inflation,0.1334050459520914,0.1,2,0.463,Fail to reject stationarity null.

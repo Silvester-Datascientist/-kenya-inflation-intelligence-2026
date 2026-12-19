@@ -1,0 +1,134 @@
+
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+STATISTICAL ANALYSIS REPORT
+
+By Sir Silvester Ochieng
+
+====================================================
+1. DATA COVERAGE
+====================================================
+
+Period: November 2025 to November 2026
+Monthly observations: 13
+
+This analysis uses the currently available cleaned
+datasets. It does not represent a complete historical
+Kenya inflation series.
+
+====================================================
+2. DESCRIPTIVE STATISTICS
+====================================================
+
+Mean headline inflation:
+5.815%
+
+Standard deviation:
+1.238
+
+Minimum headline inflation:
+4.300%
+
+Maximum headline inflation:
+7.600%
+
+====================================================
+3. OVERALL CPI MOVEMENT
+====================================================
+
+Starting CPI:
+147.08
+
+Ending CPI:
+158.30
+
+Absolute change:
+11.22 index points
+
+Relative change:
+7.63%
+
+====================================================
+4. CORRELATION ANALYSIS
+====================================================
+
+Pearson correlation:
+0.8239
+
+Pearson p-value:
+0.000535
+
+Spearman correlation:
+0.7555
+
+Spearman p-value:
+0.002819
+
+====================================================
+5. HYPOTHESIS TESTING
+====================================================
+
+H0: No linear association between core and
+non-core inflation.
+
+H1: A linear association exists between core and
+non-core inflation.
+
+Significance level:
+0.05
+
+Decision:
+Reject the null hypothesis (H0).
+
+Interpretation:
+The observed linear association is statistically significant at the 5% level.
+
+====================================================
+6. CONFIDENCE INTERVAL
+====================================================
+
+Mean headline inflation:
+5.815%
+
+95% confidence interval:
+5.068% to 6.563%
+
+====================================================
+7. INFLATION RANKINGS
+====================================================
+
+Highest annual division inflation:
+Transport:
+16.90%
+
+Highest annual commodity price increase:
+Kerosene/Paraffin:
+41.60%
+
+====================================================
+8. LIMITATIONS
+====================================================
+
+1. The analysis currently uses only 13 monthly
+   observations.
+
+2. A short time series limits statistical power.
+
+3. Inflation series can exhibit trends and
+   serial dependence.
+
+4. Correlation does not establish causation.
+
+5. The confidence interval describes uncertainty
+   around the sample mean under its assumptions.
+   It is not a forecast interval.
+
+6. The current analysis should not be interpreted
+   as a long-term assessment of Kenya's economy.
+
+7. Full historical monthly data must be collected
+   and verified before time-series forecasting.
+
+====================================================
+END OF REPORT
+
+By Sir Silvester Ochieng

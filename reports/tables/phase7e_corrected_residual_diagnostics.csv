@@ -1,0 +1,3 @@
+test,statistic,p_value,interpretation_at_5_percent
+Jarque-Bera normality,26.05644795349918,2.197425793078851e-06,Reject normality
+ARCH LM,17.07500529793873,0.14679757907867558,No evidence detected at 5%

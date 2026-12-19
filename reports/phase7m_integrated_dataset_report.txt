@@ -1,0 +1,82 @@
+==============================================================================
+PHASE 7M: INTEGRATED ANALYTICAL DATASET REPORT
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+==============================================================================
+
+By Sir Silvester Ochieng
+
+1. HISTORICAL DATA
+------------------------------------------------------------------------------
+Observations: 94
+Start: February 2019
+End: November 2026
+Latest CPI: 158.298
+Latest annual inflation: 7.627%
+
+2. CORE AND NON-CORE
+------------------------------------------------------------------------------
+Latest available core inflation: 4.60%
+Latest available non-core inflation: 15.50%
+Core/non-core gap: 10.90 pp
+
+3. SUPPORTING DATASETS
+------------------------------------------------------------------------------
+Division records: 13
+Commodity records: 22
+
+4. FORECAST DATA
+------------------------------------------------------------------------------
+Forecast observations: 12
+Forecast starts: December 2026
+Forecast ends: November 2027
+Final forecast CPI: 169.986
+Final forecast annual inflation: 7.384%
+
+5. COMBINED TIMELINE
+------------------------------------------------------------------------------
+Observed records: 94
+Forecast records: 12
+Total records: 106
+
+6. DATA QUALITY AUDIT
+------------------------------------------------------------------------------
+                                                   Check  Passed                                                     Details
+            Historical CPI dataset contains observations    True                                                    Rows: 94
+                         Historical CPI dates are unique    True                                            Unique dates: 94
+                      Historical CPI values are positive    True                                        Minimum CPI: 100.000
+    Historical dates are continuous monthly observations    True                                    Monthly observations: 94
+              Historical CPI has no missing observations    True                                              Missing CPI: 0
+               Division weights approximately total 100%    True                                     Weight total: 100.0002%
+                      Commodity dataset contains records    True                                       Commodity records: 22
+                           Commodity prices are positive    True             Checked November 2025 and November 2026 prices.
+                       Core and non-core data integrated    True         Core and non-core values joined to historical data.
+               Forecast contains 12 monthly observations    True                                   Forecast observations: 12
+                   Forecast dates are unique and monthly    True Forecast period: 2026-12-01 00:00:00 to 2027-11-01 00:00:00
+                        Forecast follows historical data    True            Historical ends 2026-11; forecast starts 2026-12
+     Forecast confidence intervals are correctly ordered    True         Checked forecast CPI and 80%/95% interval ordering.
+Combined timeline contains observed and forecast records    True                                       Combined records: 106
+
+Checks passed: 14/14
+
+7. METHODOLOGICAL NOTES
+------------------------------------------------------------------------------
+- CPI index levels and inflation rates are different measures.
+- Historical values are observations; future values are model forecasts.
+- Forecast intervals express model uncertainty.
+- Core/non-core observations are only available for their supplied months.
+- Division and commodity data refer to November 2026.
+- Weighted division pressure is not an official KNBS contribution.
+- Forecast results are conditional estimates, not guaranteed outcomes.
+
+8. OUTPUT FILES
+------------------------------------------------------------------------------
+C:\Users\silve\Documents\KENYA_INFLATION_INTELLIGENCE_2026\data\processed\integrated\kenya_master_monthly_dataset.csv
+C:\Users\silve\Documents\KENYA_INFLATION_INTELLIGENCE_2026\data\processed\integrated\kenya_forecast_dataset.csv
+C:\Users\silve\Documents\KENYA_INFLATION_INTELLIGENCE_2026\data\processed\integrated\kenya_observed_and_forecast_timeline.csv
+C:\Users\silve\Documents\KENYA_INFLATION_INTELLIGENCE_2026\data\processed\integrated\kenya_division_inflation_dataset.csv
+C:\Users\silve\Documents\KENYA_INFLATION_INTELLIGENCE_2026\data\processed\integrated\kenya_commodity_price_dataset.csv
+C:\Users\silve\Documents\KENYA_INFLATION_INTELLIGENCE_2026\reports\tables\phase7m_master_dataset_summary.csv
+C:\Users\silve\Documents\KENYA_INFLATION_INTELLIGENCE_2026\reports\tables\phase7m_integrated_data_quality_audit.csv
+
+By Sir Silvester Ochieng
+==============================================================================

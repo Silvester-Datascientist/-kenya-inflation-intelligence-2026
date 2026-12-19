@@ -1,0 +1,87 @@
+===========================================================================
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7E: ADVANCED MODEL DIAGNOSTICS
+By Sir Silvester Ochieng
+===========================================================================
+
+1. DATA
+Observations: 94
+Start: February 2019
+End: November 2026
+Frequency: Monthly (MS)
+
+2. SELECTED MODEL
+SARIMA(1,1,1)(0,0,1,12)
+Full-sample convergence: True
+Successful convergence flags: 10/10
+
+3. ROLLING VALIDATION
+Average SARIMA fold MAE: 1.7014
+Average SARIMA fold RMSE: 2.0568
+Best average-RMSE model: SARIMA_1_1_1_01112
+Best model average fold RMSE: 2.0568
+
+Fold-by-fold metrics:
+ fold              model  training_observations  testing_observations      MAE     RMSE  MAPE_percent  Forecast_bias
+    1 SARIMA_1_1_1_01112                     58                    12 0.753886 0.911270      0.539103       0.723075
+    1        ARIMA_1_1_1                     58                    12 1.008036 1.195923      0.721009       1.008036
+    2 SARIMA_1_1_1_01112                     64                    12 0.649473 0.755856      0.457455       0.132410
+    2        ARIMA_1_1_1                     64                    12 0.773252 0.935316      0.548279       0.732379
+    3 SARIMA_1_1_1_01112                     70                    12 2.959170 3.214262      2.033101      -2.959170
+    3        ARIMA_1_1_1                     70                    12 2.600793 2.789096      1.787633      -2.600793
+    4 SARIMA_1_1_1_01112                     76                    12 0.956204 1.581369      0.630927      -0.956204
+    4        ARIMA_1_1_1                     76                    12 0.798225 1.397028      0.527020      -0.371877
+    5 SARIMA_1_1_1_01112                     82                    12 3.188145 3.821467      2.048058      -3.188145
+    5        ARIMA_1_1_1                     82                    12 4.625894 5.321582      2.977619      -4.625894
+
+4. PREDICTION INTERVAL COVERAGE
+Coverage is the proportion of observed CPI values falling inside the forecast interval.
+confidence_level  number_of_forecasts  empirical_coverage_percent  average_interval_width  minimum_interval_width  maximum_interval_width
+             80%                   60                   66.666667                4.937165                0.990291                10.14062
+             95%                   60                   91.666667                7.550743                1.514519                15.50874
+
+5. RESIDUAL DIAGNOSTICS
+Residual mean: 0.570258
+Residual standard deviation: 11.515467
+Jarque-Bera p-value: 0.000000
+ARCH LM p-value: 0.074379
+
+Ljung-Box tests:
+ lag   lb_stat  lb_pvalue
+  12 14.547836    0.26710
+  24 14.572737    0.93264
+
+6. PARAMETER ESTIMATES
+parameter  estimate  standard_error  confidence_lower  confidence_upper      p_value
+    ar.L1  0.999021        0.021518          0.956848          1.041195 0.000000e+00
+    ma.L1 -0.863575        0.061784         -0.984669         -0.742482 2.141265e-44
+ ma.S.L12  0.477103        0.151246          0.180667          0.773539 1.607810e-03
+   sigma2  0.214982        0.027650          0.160788          0.269175 7.541669e-15
+
+7. MODEL WARNINGS
+Total captured warning/error messages: 0
+No warnings or fit errors were captured.
+
+8. PARAMETER STABILITY
+parameter  count      mean      std       min       max
+    ar.L1     11  0.960738 0.018884  0.931564  0.999021
+    ma.L1     11 -0.682483 0.090277 -0.863575 -0.534330
+ ma.S.L12      6  0.563462 0.061000  0.477103  0.613274
+   sigma2     11  0.188444 0.022863  0.149083  0.214982
+
+9. METHODOLOGICAL LIMITATIONS
+- The dataset contains a relatively short monthly time series.
+- Rolling validation folds overlap; repeated test months are not independent observations.
+- Average fold metrics and pooled metrics answer different questions.
+- Prediction interval coverage is estimated from a limited number of overlapping validation forecasts.
+- A p-value above 0.05 does not prove that a model assumption is true.
+- Normality and ARCH tests have limited power in a short time series.
+- Stable historical performance does not guarantee future accuracy.
+- This model describes the historical CPI index; it does not establish the causes of inflation.
+- The KNBS historical source values and any changes in CPI methodology or base period should be independently verified.
+
+10. CONCLUSION
+The SARIMA model should be assessed using the combined evidence from convergence, rolling validation, residual diagnostics, prediction interval coverage and parameter stability. No single diagnostic test is sufficient to establish model reliability.
+
+END OF PHASE 7E REPORT
+===========================================================================

@@ -1,0 +1,14 @@
+division,weight_pct,annual_inflation_pct,weighted_pressure_proxy_pp,official_total_contribution_pp,proxy_minus_official_pp
+Food and Non-Alcoholic Beverages,32.9094,10.8,3.5542152,3.4,0.15421519999999989
+"Alcoholic Beverages, Tobacco and Narcotics",3.3289,2.9,0.0965381,0.1,-0.003461900000000004
+Clothing and Footwear,2.9914,2.3,0.0688022,0.2,-0.13119780000000003
+"Housing, Water, Electricity, Gas and Other Fuels",14.6124,4.0,0.584496,0.6,-0.015503999999999962
+"Furnishings, Household Equipment and Routine Household Maintenance",3.7372,3.1,0.11585320000000002,0.3,-0.18414679999999997
+Health,2.9116,2.8,0.0815248,0.2,-0.11847520000000002
+Transport,9.6468,16.9,1.6303092000000001,1.7,-0.06969079999999983
+Information and Communication,7.784,0.2,0.015568,0.1,-0.08443200000000001
+"Recreation, Sport and Culture",1.7219,3.9,0.0671541,0.1,-0.03284590000000001
+Education Services,5.562,3.1,0.172422,0.2,-0.02757800000000002
+Restaurants and Accommodation Services,8.0991,3.3,0.2672703,0.3,-0.03272969999999997
+Insurance and Financial Services,2.2423,1.1,0.024665300000000005,0.1,-0.0753347
+"Personal Care, Social Protection and Miscellaneous Goods and Services",4.4532,2.9,0.1291428,0.2,-0.07085720000000001

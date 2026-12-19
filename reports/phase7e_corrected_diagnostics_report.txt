@@ -1,0 +1,100 @@
+===========================================================================
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7E — CORRECTED ADVANCED MODEL DIAGNOSTICS
+By Sir Silvester Ochieng
+===========================================================================
+
+1. DATA
+Observations: 94
+Start: February 2019
+End: November 2026
+Frequency: Monthly
+
+2. MODEL
+SARIMA(1,1,1)(0,0,1,12)
+Final convergence: True
+
+3. ROLLING VALIDATION
+SARIMA average fold MAE: 1.701376
+SARIMA average fold RMSE: 2.056845
+SARIMA average fold bias: -1.249607
+Best average-RMSE model: SARIMA_1_1_1_01112
+
+ fold              model  training_observations  testing_observations      MAE     RMSE  MAPE_percent  Forecast_bias
+    1 SARIMA_1_1_1_01112                     58                    12 0.753886 0.911270      0.539103       0.723075
+    1        ARIMA_1_1_1                     58                    12 1.008036 1.195923      0.721009       1.008036
+    2 SARIMA_1_1_1_01112                     64                    12 0.649473 0.755856      0.457455       0.132410
+    2        ARIMA_1_1_1                     64                    12 0.773252 0.935316      0.548279       0.732379
+    3 SARIMA_1_1_1_01112                     70                    12 2.959170 3.214262      2.033101      -2.959170
+    3        ARIMA_1_1_1                     70                    12 2.600793 2.789096      1.787633      -2.600793
+    4 SARIMA_1_1_1_01112                     76                    12 0.956204 1.581369      0.630927      -0.956204
+    4        ARIMA_1_1_1                     76                    12 0.798225 1.397028      0.527020      -0.371877
+    5 SARIMA_1_1_1_01112                     82                    12 3.188145 3.821467      2.048058      -3.188145
+    5        ARIMA_1_1_1                     82                    12 4.625894 5.321582      2.977619      -4.625894
+
+4. PREDICTION INTERVAL COVERAGE
+Coverage is based on overlapping rolling-origin forecasts.
+confidence_level  number_of_forecasts  empirical_coverage_percent  average_interval_width  minimum_interval_width  maximum_interval_width
+             80%                   60                   66.666667                4.937165                0.990291                10.14062
+             95%                   60                   91.666667                7.550743                1.514519                15.50874
+
+5. RESIDUAL BURN-IN
+Raw residual count: 94
+Likelihood burn-in excluded: 15
+Usable residual count: 79
+Residual tests below use the post-burn-in residual sample.
+
+6. RESIDUAL SUMMARY
+ raw_residual_count  likelihood_burn_in_excluded  usable_residual_count  residual_mean  residual_standard_deviation  skewness  kurtosis_pearson
+                 94                           15                     79          0.032                     0.476422  1.033534          5.159858
+
+7. RESIDUAL DIAGNOSTICS
+                 test  statistic  p_value interpretation_at_5_percent
+Jarque-Bera normality  26.056448 0.000002            Reject normality
+              ARCH LM  17.075005 0.146798  No evidence detected at 5%
+
+ lag   lb_stat  lb_pvalue
+  12 15.917185   0.195059
+  24 25.014109   0.404994
+
+8. FINAL MODEL PARAMETERS
+parameter  estimate  standard_error  confidence_lower  confidence_upper      p_value
+    ar.L1  0.999021        0.021518          0.956848          1.041195 0.000000e+00
+    ma.L1 -0.863575        0.061784         -0.984669         -0.742482 2.141265e-44
+ ma.S.L12  0.477103        0.151246          0.180667          0.773539 1.607810e-03
+   sigma2  0.214982        0.027650          0.160788          0.269175 7.541669e-15
+
+9. SARIMA PARAMETER STABILITY — SARIMA ONLY
+parameter  count      mean      std       min       max
+    ar.L1      5  0.949533 0.014577  0.931564  0.964263
+    ma.L1      5 -0.655647 0.068488 -0.731650 -0.584072
+ ma.S.L12      5  0.580734 0.049131  0.493642  0.613274
+   sigma2      5  0.167671 0.014496  0.149083  0.186224
+
+10. ARIMA PARAMETER STABILITY — ARIMA ONLY
+parameter  count      mean      std       min       max
+    ar.L1      5  0.964286 0.011828  0.944522  0.975569
+    ma.L1      5 -0.673101 0.080470 -0.739008 -0.534330
+   sigma2      5  0.203908 0.009071  0.189649  0.214192
+
+11. WARNINGS
+Total captured warning/error messages: 1
+              stage        fold              model                                                                                                                                                                                                                                                                                                                                           warning
+RESIDUAL_DIAGNOSTIC FULL_SAMPLE SARIMA_1_1_1_01112 acorr_lm currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+
+12. METHODOLOGICAL LIMITATIONS
+- Burn-in exclusion addresses initialisation residuals but does not guarantee normally distributed residuals.
+- Non-significant tests do not prove that model assumptions hold.
+- Five rolling folds overlap, so repeated test months are not independent observations.
+- Interval coverage is based on a limited validation design.
+- Parameter variation across training samples is descriptive.
+- A near-unit AR coefficient requires further investigation.
+- Historical forecasting accuracy does not guarantee future accuracy.
+- CPI forecasting does not establish the causes of inflation.
+- Historical KNBS source values and methodological continuity must be verified independently.
+
+13. CONCLUSION
+The selected SARIMA model remains a candidate supported by rolling validation. Its final assessment must consider residual diagnostics, interval coverage, parameter stability, convergence and comparison with simpler benchmark models.
+
+END OF CORRECTED PHASE 7E
+===========================================================================

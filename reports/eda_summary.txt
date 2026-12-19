@@ -1,0 +1,12 @@
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+EXPLORATORY DATA ANALYSIS SUMMARY
+By Sir Silvester Ochieng Opondo
+
+Starting CPI: 147.08
+Ending CPI: 158.3
+Starting headline inflation: 4.5%
+Ending headline inflation: 7.6%
+Highest inflation division: Transport
+Highest division inflation: 16.9%
+Highest commodity price increase: Kerosene/Paraffin
+Commodity price change: 41.6%

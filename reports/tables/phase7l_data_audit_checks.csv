@@ -1,0 +1,8 @@
+Check,Passed,Details
+Division weights sum approximately to 100%,True,Observed weight total: 100.0002%
+All 13 divisions matched official Table 5,True,Matched divisions: 13
+Official core plus non-core equals headline,True,4.7 + 2.9 = 7.6
+Published division totals reconcile within rounding tolerance,True,Displayed rows: 7.5 pp; headline: 7.6 pp
+Official core rows reconcile within rounding tolerance,True,Core rows: 4.7 pp; published core total: 4.7 pp
+Official non-core rows reconcile within rounding tolerance,True,Non-core rows: 3.0 pp; published non-core total: 2.9 pp
+Core/non-core annual rates match November 2026,True,Core=4.60%; Non-core=15.50%

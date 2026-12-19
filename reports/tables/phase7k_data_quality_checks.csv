@@ -1,0 +1,8 @@
+Check,Passed,Details
+Division weights are positive,True,Minimum weight: 1.7219
+Division weights sum approximately to 100%,True,Observed total: 100.0002%
+Division inflation values are numeric,True,Rows: 13
+Commodity prices are positive,True,Checked all three reported price columns.
+Core and non-core indexes are positive,True,Rows: 13
+Core/non-core dates are unique,True,Rows: 13
+Commodity annual recalculations are finite,True,Calculated from reported average prices.

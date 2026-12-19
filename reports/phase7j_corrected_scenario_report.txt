@@ -1,0 +1,80 @@
+===========================================================================
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7J - CORRECTED FORECAST SCENARIO ANALYSIS
+===========================================================================
+
+1. DATA AND MODEL
+---------------------------------------------------------------------------
+Observations: 94
+Historical start: February 2019
+Historical end: November 2026
+Latest CPI: 158.2980
+Model order: (1, 1, 1)
+Seasonal order: (0, 0, 1, 12)
+Training strategy: Expanding window
+Model converged: True
+
+2. SCENARIO METHOD
+---------------------------------------------------------------------------
+Each scenario adds a fixed percentage-point adjustment to
+the baseline monthly CPI growth rate.
+Scenario CPI is calculated recursively from the previous
+scenario month's CPI.
+
+Formula:
+Scenario CPI(t) = Scenario CPI(t-1) *
+[1 + (Baseline monthly growth(t) + adjustment)/100]
+
+3. BASELINE FORECAST
+---------------------------------------------------------------------------
+December 2026: CPI=159.2262; monthly growth=0.5864%; annual inflation=7.571%; 95% CPI interval=[158.3175, 160.1350]
+January 2027: CPI=160.1304; monthly growth=0.5678%; annual inflation=7.499%; 95% CPI interval=[158.7554, 161.5053]
+February 2027: CPI=160.7620; monthly growth=0.3944%; annual inflation=7.749%; 95% CPI interval=[158.9664, 162.5576]
+March 2027: CPI=161.6485; monthly growth=0.5515%; annual inflation=7.766%; 95% CPI interval=[159.4447, 163.8523]
+April 2027: CPI=163.1975; monthly growth=0.9582%; annual inflation=7.261%; 95% CPI interval=[160.5864, 165.8086]
+May 2027: CPI=164.8941; monthly growth=1.0396%; annual inflation=6.686%; 95% CPI interval=[161.8713, 167.9169]
+June 2027: CPI=165.5694; monthly growth=0.4095%; annual inflation=6.881%; 95% CPI interval=[162.1278, 169.0111]
+July 2027: CPI=166.2802; monthly growth=0.4293%; annual inflation=7.139%; 95% CPI interval=[162.4110, 170.1493]
+August 2027: CPI=167.1235; monthly growth=0.5072%; annual inflation=7.234%; 95% CPI interval=[162.8173, 171.4296]
+September 2027: CPI=167.9541; monthly growth=0.4970%; annual inflation=7.339%; 95% CPI interval=[163.2010, 172.7072]
+October 2027: CPI=169.0446; monthly growth=0.6493%; annual inflation=7.263%; 95% CPI interval=[163.8344, 174.2549]
+November 2027: CPI=169.9860; monthly growth=0.5569%; annual inflation=7.384%; 95% CPI interval=[164.3083, 175.6638]
+
+4. SCENARIO ASSUMPTIONS AND RESULTS
+---------------------------------------------------------------------------
+Stronger cooling: adjustment=-0.25 pp; November 2027 CPI=164.9853; annual inflation=4.225%; CPI difference from baseline=-5.0007
+Mild cooling: adjustment=-0.10 pp; November 2027 CPI=167.9693; annual inflation=6.110%; CPI difference from baseline=-2.0167
+Baseline: adjustment=+0.00 pp; November 2027 CPI=169.9860; annual inflation=7.384%; CPI difference from baseline=+0.0000
+Mild price pressure: adjustment=+0.10 pp; November 2027 CPI=172.0249; annual inflation=8.672%; CPI difference from baseline=+2.0389
+Stronger price pressure: adjustment=+0.25 pp; November 2027 CPI=175.1253; annual inflation=10.630%; CPI difference from baseline=+5.1393
+
+5. FORECAST UNCERTAINTY
+---------------------------------------------------------------------------
+December 2026 95% interval width: 1.8175
+November 2027 95% interval width: 11.3556
+
+6. METHODOLOGICAL LIMITATIONS
+---------------------------------------------------------------------------
+- Scenarios are hypothetical sensitivity assumptions.
+- They are not independent economic forecasts.
+- They do not identify the causes of inflation.
+- The same historical CPI comparison values are used
+  to calculate annual inflation for each scenario.
+- Scenario interval bands are baseline intervals rescaled
+  by the scenario-to-baseline CPI ratio.
+- These are illustrative bands, not independently calibrated
+  scenario-specific prediction intervals.
+- The scenarios do not separately model food, fuel, housing
+  or transport components.
+- Results depend on the selected SARIMA specification and
+  the historical data available through November 2026.
+
+7. CONCLUSION
+---------------------------------------------------------------------------
+The corrected analysis applies fixed percentage-point changes
+to baseline monthly CPI growth and compounds the resulting
+rates recursively to produce alternative CPI paths.
+The baseline SARIMA forecast remains the statistical reference.
+
+By Sir Silvester Ochieng
+===========================================================================

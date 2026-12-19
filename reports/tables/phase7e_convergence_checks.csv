@@ -1,0 +1,11 @@
+fold,model,converged,warning_count
+1,SARIMA_1_1_1_01112,True,0
+1,ARIMA_1_1_1,True,0
+2,SARIMA_1_1_1_01112,True,0
+2,ARIMA_1_1_1,True,0
+3,SARIMA_1_1_1_01112,True,0
+3,ARIMA_1_1_1,True,0
+4,SARIMA_1_1_1_01112,True,0
+4,ARIMA_1_1_1,True,0
+5,SARIMA_1_1_1_01112,True,0
+5,ARIMA_1_1_1,True,0

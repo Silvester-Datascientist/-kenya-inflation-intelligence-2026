@@ -1,0 +1,14 @@
+division,weight_pct,cpi_change_mom_pct,cpi_change_yoy_pct,reference_month,source,source_page,weighted_inflation_pressure_proxy_pp,weighted_monthly_pressure_proxy_pp,annual_inflation_rank,weighted_pressure_rank,weight_rank
+Transport,9.6468,0.3,16.9,2026-11,"KNBS CPI and Inflation Report, November 2026",3,1.6303092000000001,0.028940399999999998,1,2,3
+Food and Non-Alcoholic Beverages,32.9094,0.8,10.8,2026-11,"KNBS CPI and Inflation Report, November 2026",3,3.5542152,0.2632752,2,1,1
+"Housing, Water, Electricity, Gas and Other Fuels",14.6124,0.2,4.0,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.584496,0.029224800000000002,3,3,2
+"Recreation, Sport and Culture",1.7219,0.4,3.9,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.0671541,0.006887600000000001,4,11,13
+Restaurants and Accommodation Services,8.0991,0.4,3.3,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.2672703,0.0323964,5,4,4
+"Furnishings, Household Equipment and Routine Household Maintenance",3.7372,0.1,3.1,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.11585320000000002,0.0037372000000000004,6,7,8
+Education Services,5.562,0.0,3.1,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.172422,0.0,6,5,6
+"Personal Care, Social Protection and Miscellaneous Goods and Services",4.4532,0.2,2.9,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.1291428,0.0089064,8,6,7
+"Alcoholic Beverages, Tobacco and Narcotics",3.3289,0.2,2.9,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.0965381,0.0066578,8,8,9
+Health,2.9116,0.1,2.8,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.0815248,0.0029116000000000003,10,9,11
+Clothing and Footwear,2.9914,0.3,2.3,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.0688022,0.0089742,11,10,10
+Insurance and Financial Services,2.2423,0.0,1.1,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.024665300000000005,0.0,12,12,12
+Information and Communication,7.784,-0.6,0.2,2026-11,"KNBS CPI and Inflation Report, November 2026",3,0.015568,-0.046703999999999996,13,13,5

@@ -1,0 +1,60 @@
+===========================================================================
+PHASE 7I: EXPANDING VS ROLLING WINDOW REPORT
+===========================================================================
+
+PROJECT: KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+AUTHOR: By Sir Silvester Ochieng
+
+1. VALIDATION DESIGN
+---------------------------------------------------------------------------
+Observations: 94
+Forecast origins: 5
+Forecast horizon: 12 months
+Expanding initial training size: 58 months
+Rolling window size: 58 months
+
+2. AVERAGE FOLD PERFORMANCE
+---------------------------------------------------------------------------
+   Window           Model  Successful_Folds  Average_Fold_MAE  Average_Fold_RMSE  Average_Fold_MAPE  Average_CPI_Bias  Average_Annual_Inflation_MAE_pp  Average_Annual_Inflation_RMSE_pp  Average_95_Coverage  Average_95_Interval_Width
+Expanding    ARIMA(1,1,1)                 5          1.961240           2.327789           1.312312         -1.171630                         1.381710                          1.634869            86.666667                   8.436702
+Expanding Selected SARIMA                 5          1.701376           2.056845           1.141729         -1.249607                         1.200458                          1.445647            91.666667                   7.550743
+  Rolling    ARIMA(1,1,1)                 5          1.948597           2.278661           1.311447         -0.817358                         1.378043                          1.605546            86.666667                   7.298133
+  Rolling Selected SARIMA                 5          1.806737           2.121894           1.211221         -1.359642                         1.273760                          1.490726            80.000000                   5.931620
+
+3. POOLED PERFORMANCE
+---------------------------------------------------------------------------
+   Window           Model  Forecast_Count      MAE     RMSE  MAPE_percent  Bias_Forecast_minus_Actual  Pooled_95_CI_Coverage_percent
+Expanding    ARIMA(1,1,1)              60 1.961240 2.840952      1.312312                   -1.171630                      86.666667
+Expanding Selected SARIMA              60 1.701376 2.401564      1.141729                   -1.249607                      91.666667
+  Rolling    ARIMA(1,1,1)              60 1.948597 2.600517      1.311447                   -0.817358                      86.666667
+  Rolling Selected SARIMA              60 1.806737 2.506840      1.211221                   -1.359642                      80.000000
+
+4. WINDOW COMPARISON
+---------------------------------------------------------------------------
+          Model  Expanding_Average_RMSE  Rolling_Average_RMSE  Rolling_RMSE_Improvement_percent Preferred_Window
+Selected SARIMA                2.056845              2.121894                         -3.162558        Expanding
+   ARIMA(1,1,1)                2.327789              2.278661                          2.110521          Rolling
+
+5. INTERPRETATION
+---------------------------------------------------------------------------
+For Selected SARIMA, the preferred window by average fold RMSE is Expanding. Rolling-window RMSE improvement relative to expanding-window RMSE is -3.16%.
+For ARIMA(1,1,1), the preferred window by average fold RMSE is Rolling. Rolling-window RMSE improvement relative to expanding-window RMSE is 2.11%.
+
+A positive rolling RMSE improvement means rolling performed better. A negative value means expanding performed better.
+
+6. IMPORTANT LIMITATIONS
+---------------------------------------------------------------------------
+- The rolling window length is fixed at 58 months.
+- Only two model specifications are compared.
+- Five validation folds provide limited evidence.
+- The forecast folds overlap, so pooled forecast errors are not independent observations.
+- A lower validation error does not guarantee better future performance.
+- The rolling approach discards older observations, while the expanding approach retains them.
+- Annual inflation uses the known CPI from twelve months earlier as its comparison baseline.
+- The results do not establish that a structural break has occurred.
+
+7. RECOMMENDATION
+---------------------------------------------------------------------------
+Select a preferred training-window strategy only after considering average and pooled errors, forecast bias, prediction interval coverage, convergence and performance consistency across folds.
+
+By Sir Silvester Ochieng

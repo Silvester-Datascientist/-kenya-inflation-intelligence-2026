@@ -1,0 +1,137 @@
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 6: ADVANCED STATISTICAL MODELLING
+======================================================================
+
+RESEARCH MODEL
+Headline Inflation = β0 + β1(Core Inflation) + β2(Non-core Inflation) + error
+
+OBSERVATIONS
+Number of observations: 13
+Start date: 2025-11-01
+End date: 2026-11-01
+
+ORDINARY OLS MODEL SUMMARY
+                                OLS Regression Results                                
+======================================================================================
+Dep. Variable:     headline_inflation_yoy_pct   R-squared:                       0.998
+Model:                                    OLS   Adj. R-squared:                  0.998
+Method:                         Least Squares   F-statistic:                     2679.
+Date:                        Wed, 16 Dec 2026   Prob (F-statistic):           2.25e-14
+Time:                                07:57:35   Log-Likelihood:                 20.159
+No. Observations:                          13   AIC:                            -34.32
+Df Residuals:                              10   BIC:                            -32.62
+Df Model:                                   2                                         
+Covariance Type:                    nonrobust                                         
+==============================================================================================
+                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+const                         -0.0505      0.105     -0.482      0.640      -0.284       0.183
+core_inflation_yoy_pct         0.7634      0.034     22.528      0.000       0.688       0.839
+non_core_inflation_yoy_pct     0.2700      0.013     20.906      0.000       0.241       0.299
+==============================================================================
+Omnibus:                        0.337   Durbin-Watson:                   0.994
+Prob(Omnibus):                  0.845   Jarque-Bera (JB):                0.232
+Skew:                          -0.264   Prob(JB):                        0.890
+Kurtosis:                       2.613   Cond. No.                         90.0
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HC3 ROBUST MODEL SUMMARY
+                                OLS Regression Results                                
+======================================================================================
+Dep. Variable:     headline_inflation_yoy_pct   R-squared:                       0.998
+Model:                                    OLS   Adj. R-squared:                  0.998
+Method:                         Least Squares   F-statistic:                     2898.
+Date:                        Wed, 16 Dec 2026   Prob (F-statistic):           1.52e-14
+Time:                                07:57:35   Log-Likelihood:                 20.159
+No. Observations:                          13   AIC:                            -34.32
+Df Residuals:                              10   BIC:                            -32.62
+Df Model:                                   2                                         
+Covariance Type:                          HC3                                         
+==============================================================================================
+                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+const                         -0.0505      0.097     -0.520      0.614      -0.267       0.166
+core_inflation_yoy_pct         0.7634      0.029     26.001      0.000       0.698       0.829
+non_core_inflation_yoy_pct     0.2700      0.011     24.108      0.000       0.245       0.295
+==============================================================================
+Omnibus:                        0.337   Durbin-Watson:                   0.994
+Prob(Omnibus):                  0.845   Jarque-Bera (JB):                0.232
+Skew:                          -0.264   Prob(JB):                        0.890
+Kurtosis:                       2.613   Cond. No.                         90.0
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+MODEL PERFORMANCE
+            Metric     Value
+         R-squared  0.998137
+Adjusted R-squared  0.997764
+              RMSE  0.051321
+               MAE  0.039026
+      Observations 13.000000
+
+REGRESSION COEFFICIENTS
+                  Variable  Coefficient      P_Value  Lower_95_CI  Upper_95_CI
+                     const    -0.050520 6.402949e-01    -0.284142     0.183101
+    core_inflation_yoy_pct     0.763428 6.682453e-10     0.687922     0.838933
+non_core_inflation_yoy_pct     0.270018 1.391061e-09     0.241240     0.298796
+
+MULTICOLLINEARITY RESULTS
+                  Variable      VIF
+                     const 1.000000
+    core_inflation_yoy_pct 3.113416
+non_core_inflation_yoy_pct 3.113416
+
+MODEL DIAGNOSTICS
+                             Diagnostic  Statistic  P_Value
+            Shapiro-Wilk normality test   0.968306 0.873276
+  Breusch-Pagan heteroscedasticity test   0.279867 0.869416
+                Durbin-Watson statistic   0.993609      NaN
+Breusch-Godfrey serial correlation test   3.364221 0.185981
+
+
+MODEL INTERPRETATION
+
+R-squared: 0.9981
+Adjusted R-squared: 0.9978
+
+The model explains a relatively large share of sample variation.
+
+RMSE: 0.0513
+MAE: 0.0390
+
+RESIDUAL DIAGNOSTICS
+
+Shapiro-Wilk p-value: 0.8733
+The Shapiro-Wilk test does not reject residual normality at the 5% level.
+
+Breusch-Pagan p-value: 0.8694
+The Breusch-Pagan test does not identify significant heteroscedasticity at the 5% level.
+
+Durbin-Watson statistic: 0.9936
+
+Breusch-Godfrey p-value: 0.1860
+The Breusch-Godfrey test does not identify significant serial correlation at the 5% level.
+
+IMPORTANT INTERPRETATION LIMITATIONS
+
+1. The dataset contains only 13 observations.
+2. Headline inflation is related to the CPI components
+   represented by core and non-core inflation.
+3. This relationship does not establish causation.
+4. Multicollinearity may make individual regression
+   coefficients unstable.
+5. Monthly observations may not be independent.
+6. Diagnostic tests have limited power with such a small
+   sample.
+7. This model is exploratory and is not suitable for
+   dependable future inflation forecasting.
+8. A longer, verified monthly KNBS dataset is required
+   before developing a forecasting model.
+
+RESEARCH CREDIT
+By Sir Silvester Ochieng

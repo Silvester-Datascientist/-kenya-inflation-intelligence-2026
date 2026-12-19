@@ -1,0 +1,89 @@
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7G: FORECAST EVALUATION AND ECONOMIC INTERPRETATION
+By Sir Silvester Ochieng
+==============================================================================
+
+1. DATA DESCRIPTION
+Observations: 94
+Start: February 2019
+End: November 2026
+Latest CPI index: 158.2980
+Latest calculated annual CPI change: 7.6271%
+
+2. VALIDATION DESIGN
+Initial training size: 58
+Forecast horizon: 12 months
+Rolling step: 6 months
+Number of planned folds: 5
+Each fold fits its model only on observations available at that forecast origin.
+Validation windows overlap; pooled forecasts are therefore not independent observations.
+
+3. MODEL PERFORMANCE SUMMARY
+                           Model  Successful_Folds  Average_Fold_MAE  Average_Fold_RMSE  Average_Fold_MAPE  Average_CPI_Bias  Average_Annual_Inflation_MAE_pp  Average_Annual_Inflation_RMSE_pp  Average_80_Coverage  Average_95_Coverage  Average_80_Width  Average_95_Width
+Selected SARIMA(1,1,1)(0,0,1,12)                 5          1.701376           2.056845           1.141729         -1.249607                         1.200458                          1.445647            66.666667            91.666667          4.937165          7.550743
+                    ARIMA(1,1,1)                 5          1.961240           2.327789           1.312312         -1.171630                         1.381710                          1.634869            68.333333            86.666667          5.516463          8.436702
+         SARIMA(0,1,1)(0,0,1,12)                 5          2.291675           2.731916           1.538816         -2.268695                         1.617784                          1.922092            58.333333            78.333333          4.046770          6.189001
+
+4. POOLED FORECAST PERFORMANCE
+                           Model  Pooled_Forecast_Count      MAE     RMSE  MAPE_percent  Bias_Forecast_Minus_Actual  Annual_Inflation_MAE_pp  Annual_Inflation_RMSE_pp  Annual_Inflation_Bias_pp  Coverage_80_percent  Coverage_95_percent  Mean_80_Interval_Width  Mean_95_Interval_Width
+                    ARIMA(1,1,1)                     60 1.961240 2.840952      1.312312                   -1.171630                 1.381710                  1.970973                 -0.800141            68.333333            86.666667                5.516463                8.436702
+         SARIMA(0,1,1)(0,0,1,12)                     60 2.291675 2.981186      1.538816                   -2.268695                 1.617784                  2.080379                 -1.600809            58.333333            78.333333                4.046770                6.189001
+Selected SARIMA(1,1,1)(0,0,1,12)                     60 1.701376 2.401564      1.141729                   -1.249607                 1.200458                  1.676818                 -0.866188            66.666667            91.666667                4.937165                7.550743
+
+5. SELECTED MODEL FORECAST ERROR INVESTIGATION
+ Fold       Date  Actual_CPI  Forecast_CPI  Forecast_Error  Absolute_Error
+    5 2026-11-01     158.298    152.148567       -6.149433        6.149433
+    5 2026-10-01     157.598    152.012594       -5.585406        5.585406
+    5 2026-09-01     156.470    151.674632       -4.795368        4.795368
+    4 2026-05-01     154.560    149.967188       -4.592812        4.592812
+    3 2025-10-01     146.840    142.250304       -4.589696        4.589696
+    3 2025-11-01     147.080    142.493858       -4.586142        4.586142
+    5 2026-08-01     155.850    151.275215       -4.574785        4.574785
+    5 2026-05-01     154.560    150.170417       -4.389583        4.389583
+    5 2026-06-01     154.910    150.625813       -4.284187        4.284187
+    5 2026-07-01     155.200    150.916367       -4.283633        4.283633
+    3 2025-09-01     146.560    142.296042       -4.263958        4.263958
+    3 2025-08-01     146.210    142.360606       -3.849394        3.849394
+    3 2025-07-01     145.740    142.215823       -3.524177        3.524177
+    3 2025-06-01     145.580    142.251260       -3.328740        3.328740
+    3 2025-05-01     144.880    142.004443       -2.875557        2.875557
+
+6. PARAMETER STABILITY
+                           Model Parameter  Fold_Mean  Fold_Standard_Deviation  Fold_Minimum  Fold_Maximum  Fold_Count  Full_Sample_Estimate  Full_Sample_Outside_Fold_Range
+                    ARIMA(1,1,1)     ar.L1   0.964286                 0.011828      0.944522      0.975569           5              0.993405                            True
+                    ARIMA(1,1,1)     ma.L1  -0.673101                 0.080470     -0.739008     -0.534330           5             -0.826480                            True
+                    ARIMA(1,1,1)    sigma2   0.203908                 0.009071      0.189649      0.214192           5              0.242046                            True
+         SARIMA(0,1,1)(0,0,1,12)     ma.L1   0.590124                 0.012766      0.575477      0.603050           5              0.641760                            True
+         SARIMA(0,1,1)(0,0,1,12)  ma.S.L12   0.829428                 0.073548      0.716296      0.912899           5              0.668711                            True
+         SARIMA(0,1,1)(0,0,1,12)    sigma2   0.180151                 0.022835      0.151689      0.211390           5              0.232150                            True
+Selected SARIMA(1,1,1)(0,0,1,12)     ar.L1   0.949533                 0.014577      0.931564      0.964263           5              0.999021                            True
+Selected SARIMA(1,1,1)(0,0,1,12)     ma.L1  -0.655647                 0.068488     -0.731650     -0.584072           5             -0.863575                            True
+Selected SARIMA(1,1,1)(0,0,1,12)  ma.S.L12   0.580734                 0.049131      0.493642      0.613274           5              0.477103                            True
+Selected SARIMA(1,1,1)(0,0,1,12)    sigma2   0.167671                 0.014496      0.149083      0.186224           5              0.214982                            True
+
+7. CHARACTERISTIC ROOT STABILITY
+                           Model  AR_Root_Mean  AR_Root_Min  AR_Root_Max  MA_Root_Mean  MA_Root_Min  MA_Root_Max  Successful_Fits  Full_Sample_Min_AR_Root  Full_Sample_Min_MA_Root
+                    ARIMA(1,1,1)      1.037163     1.025043     1.058737      1.505600     1.353166     1.871502                5                 1.006639                 1.209951
+         SARIMA(0,1,1)(0,0,1,12)           NaN          NaN          NaN      1.016007     1.007623     1.028195                5                      NaN                 1.034102
+Selected SARIMA(1,1,1)(0,0,1,12)      1.053349     1.037061     1.073463      1.046624     1.041587     1.060594                5                 1.000980                 1.063610
+
+8. ECONOMIC INTERPRETATION
+Latest observed CPI index: 158.2980
+Forecast CPI index at November 2027: 169.9860
+Cumulative change in CPI index from latest observation to forecast endpoint: 7.3836%
+Average forecast annual inflation across the next 12 months: 7.3143%
+Highest forecast annual inflation: 7.7657% (March 2027)
+Lowest forecast annual inflation: 6.6861% (May 2027)
+
+9. INTERPRETATION LIMITATIONS
+- The CPI index measures changes in the weighted consumer basket, not the exact expenses of every household.
+- Annual inflation is a percentage change relative to the corresponding month one year earlier.
+- A rising CPI index can coexist with a falling annual inflation rate.
+- Forecast errors from overlapping folds are not independent.
+- Interval coverage estimates are descriptive and based on a limited number of overlapping forecasts.
+- Parameter variation can reflect sample changes and estimation uncertainty.
+- Characteristic roots close to the unit circle indicate potential boundary sensitivity.
+- Historical source values and CPI methodology should be verified against original KNBS releases.
+- These are statistical model forecasts, not official KNBS forecasts or causal estimates.
+
+By Sir Silvester Ochieng

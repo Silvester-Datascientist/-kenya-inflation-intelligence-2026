@@ -1,0 +1,71 @@
+===========================================================================
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7J: FORECAST SENSITIVITY, UNCERTAINTY AND SCENARIO ANALYSIS
+===========================================================================
+
+1. DATA AND MODEL
+---------------------------------------------------------------------------
+Observations: 94
+Historical start: February 2019
+Historical end: November 2026
+Latest observed CPI: 158.2980
+Model order: (1, 1, 1)
+Seasonal order: (0, 0, 1, 12)
+Training strategy: Expanding window
+Model converged: True
+
+2. BASELINE FORECAST
+---------------------------------------------------------------------------
+December 2026: CPI=159.2262, Annual inflation=7.571%, 95% CPI interval=[158.3175, 160.1350]
+January 2027: CPI=160.1304, Annual inflation=7.499%, 95% CPI interval=[158.7554, 161.5053]
+February 2027: CPI=160.7620, Annual inflation=7.749%, 95% CPI interval=[158.9664, 162.5576]
+March 2027: CPI=161.6485, Annual inflation=7.766%, 95% CPI interval=[159.4447, 163.8523]
+April 2027: CPI=163.1975, Annual inflation=7.261%, 95% CPI interval=[160.5864, 165.8086]
+May 2027: CPI=164.8941, Annual inflation=6.686%, 95% CPI interval=[161.8713, 167.9169]
+June 2027: CPI=165.5694, Annual inflation=6.881%, 95% CPI interval=[162.1278, 169.0111]
+July 2027: CPI=166.2802, Annual inflation=7.139%, 95% CPI interval=[162.4110, 170.1493]
+August 2027: CPI=167.1235, Annual inflation=7.234%, 95% CPI interval=[162.8173, 171.4296]
+September 2027: CPI=167.9541, Annual inflation=7.339%, 95% CPI interval=[163.2010, 172.7072]
+October 2027: CPI=169.0446, Annual inflation=7.263%, 95% CPI interval=[163.8344, 174.2549]
+November 2027: CPI=169.9860, Annual inflation=7.384%, 95% CPI interval=[164.3083, 175.6638]
+
+3. SCENARIO ASSUMPTIONS
+---------------------------------------------------------------------------
+Scenario adjustments are hypothetical additions to the baseline monthly CPI growth rate.
+Stronger cooling: -0.25 percentage points per month
+Mild cooling: -0.10 percentage points per month
+Baseline: +0.00 percentage points per month
+Mild price pressure: +0.10 percentage points per month
+Stronger price pressure: +0.25 percentage points per month
+
+4. SCENARIO SUMMARY
+---------------------------------------------------------------------------
+Stronger cooling: November 2027 CPI=164.9560; annual inflation=4.206%; difference from baseline CPI=-5.0300
+Mild cooling: November 2027 CPI=167.9574; annual inflation=6.102%; difference from baseline CPI=-2.0287
+Baseline: November 2027 CPI=169.9860; annual inflation=7.384%; difference from baseline CPI=+0.0000
+Mild price pressure: November 2027 CPI=172.0371; annual inflation=8.679%; difference from baseline CPI=+2.0511
+Stronger price pressure: November 2027 CPI=175.1563; annual inflation=10.650%; difference from baseline CPI=+5.1703
+
+5. FORECAST UNCERTAINTY
+---------------------------------------------------------------------------
+December 2026 95% interval width: 1.8175
+November 2027 95% interval width: 11.3556
+
+6. METHODOLOGICAL LIMITATIONS
+---------------------------------------------------------------------------
+- Scenario adjustments are hypothetical, not observed economic shocks.
+- The scenarios do not model separate food, fuel, housing or transport components.
+- The same historical comparison CPI is used for each scenario's annual inflation calculation.
+- Scenario confidence intervals are baseline model intervals shifted by the scenario multiplier.
+- These shifted intervals are sensitivity illustrations, not independently calibrated scenario-specific prediction intervals.
+- Forecast uncertainty may be understated if future economic conditions differ substantially from the historical data.
+- The model does not establish causation or identify the causes of future price changes.
+- The selected model remains conditional on the available data and previous validation results.
+
+7. CONCLUSION
+---------------------------------------------------------------------------
+The scenario analysis demonstrates how alternative hypothetical monthly CPI growth assumptions can change the projected CPI path and annual inflation rate.
+The baseline SARIMA forecast remains the statistical reference forecast, while the alternative scenarios are sensitivity exercises.
+
+By Sir Silvester Ochieng
+===========================================================================

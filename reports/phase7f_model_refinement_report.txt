@@ -1,0 +1,89 @@
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7F: MODEL REFINEMENT AND SELECTION
+By Sir Silvester Ochieng
+========================================================================
+
+1. DATA DESCRIPTION
+Observations: 94
+Start: February 2019
+End: November 2026
+Latest CPI: 158.2980
+
+2. VALIDATION DESIGN
+Initial training size: 58
+Forecast horizon: 12 months
+Rolling step: 6 months
+Number of folds: 5
+The expanding-window design preserves chronological order. Validation windows overlap, so their errors are not independent.
+
+3. ROLLING VALIDATION SUMMARY
+                  Model  Successful_Folds  Average_MAE  Average_RMSE  RMSE_Standard_Deviation  Average_MAPE_percent  Average_Bias
+SARIMA(1,1,1)(0,0,1,12)                 5     1.701376      2.056845                 1.386046              1.141729     -1.249607
+           ARIMA(1,1,1)                 5     1.961240      2.327789                 1.820853              1.312312     -1.171630
+SARIMA(1,1,0)(0,0,1,12)                 5     2.219953      2.597482                 1.617711              1.486657     -2.014888
+           ARIMA(2,1,1)                 5     2.388662      2.702222                 1.292034              1.636358      0.363215
+SARIMA(0,1,1)(0,0,1,12)                 5     2.291675      2.731916                 1.334215              1.538816     -2.268695
+           ARIMA(2,1,0)                 5     2.381905      2.883764                 2.218464              1.588014     -1.998906
+           ARIMA(1,1,0)                 5     2.722325      3.260794                 2.116776              1.823215     -2.341691
+           ARIMA(0,1,1)                 5     3.438989      4.031885                 1.983553              2.310891     -3.369728
+
+4. SELECTED MODEL
+Selected model: SARIMA(1,1,1)(0,0,1,12)
+Average validation RMSE: 2.056845
+Average validation MAE: 1.701376
+Average validation MAPE: 1.141729%
+Selection was based on the lowest average rolling-origin RMSE among candidates completing every fold.
+
+5. INFORMATION CRITERIA
+Lowest AIC: SARIMA(1,1,1)(0,0,1,12) (114.3033)
+Lowest BIC: SARIMA(1,1,1)(0,0,1,12) (123.7811)
+AIC and BIC are in-sample fit criteria and are not substitutes for chronological out-of-sample validation.
+
+6. CHARACTERISTIC ROOTS
+                  Model  Minimum_AR_Root_Modulus  Minimum_MA_Root_Modulus          AR_Roots                                                                                                                                                                                                                                                          MA_Roots AR_Root_Near_Unit_Boundary MA_Root_Near_Unit_Boundary
+           ARIMA(0,1,1)                      NaN                 1.565150                                                                                                                                                                                                                                                                            -1.56515                        NaN                      False
+           ARIMA(1,1,0)                 1.343902                      NaN            1.3439                                                                                                                                                                                                                                                                                        False                        NaN
+           ARIMA(1,1,1)                 1.006639                 1.209951           1.00664                                                                                                                                                                                                                                                           1.20995                       True                      False
+           ARIMA(2,1,0)                 1.260299                      NaN  1.2603; -9.95295                                                                                                                                                                                                                                                                                        False                        NaN
+           ARIMA(2,1,1)                 0.996668                 0.999999 0.996668; 2.98479                                                                                                                                                                                                                                                          0.999999                       True                       True
+SARIMA(0,1,1)(0,0,1,12)                      NaN                 1.034102                   0.998866-0.267645j; 0.998866+0.267645j; 0.731221-0.731221j; 0.731221+0.731221j; 0.267645-0.998866j; 0.267645+0.998866j; -0.267645-0.998866j; -0.267645+0.998866j; -0.731221-0.731221j; -0.731221+0.731221j; -0.998866-0.267645j; -0.998866+0.267645j; -1.55821-0j                        NaN                       True
+SARIMA(1,1,0)(0,0,1,12)                 1.470618                 1.057861           1.47062                              -1.02181-0.273794j; -1.02181+0.273794j; -0.74802-0.74802j; -0.74802+0.74802j; -0.273794-1.02181j; -0.273794+1.02181j; 0.273794-1.02181j; 0.273794+1.02181j; 0.74802-0.74802j; 0.74802+0.74802j; 1.02181-0.273794j; 1.02181+0.273794j                      False                      False
+SARIMA(1,1,1)(0,0,1,12)                 1.000980                 1.063610           1.00098          -1.02737-0.275282j; -1.02737+0.275282j; -0.752086-0.752086j; -0.752086+0.752086j; -0.275282-1.02737j; -0.275282+1.02737j; 0.275282-1.02737j; 0.275282+1.02737j; 0.752086-0.752086j; 0.752086+0.752086j; 1.02737-0.275282j; 1.02737+0.275282j; 1.15798-0j                       True                      False
+
+Root moduli near one indicate proximity to a boundary. Interpret AR and MA roots according to the model's characteristic polynomials; do not treat a threshold alone as a formal test.
+
+7. ADJUSTED LJUNG-BOX TESTS
+Residual burn-in excluded: 15
+Usable residual observations: 79
+Model degrees-of-freedom adjustment: 3
+                  Model  Lag  Model_DF_Adjustment  Ljung_Box_Statistic  P_Value            Decision_At_5_Percent
+SARIMA(1,1,1)(0,0,1,12)   12                    3            15.917185 0.068631 Do not reject no-autocorrelation
+SARIMA(1,1,1)(0,0,1,12)   24                    3            25.014109 0.246554 Do not reject no-autocorrelation
+
+A large p-value means the test does not reject the no-autocorrelation null at the tested lag; it does not prove that residuals are independent.
+
+8. 12-MONTH FORECAST
+      Date  Forecast_CPI  Lower_95_CI  Upper_95_CI  Forecast_Annual_Inflation_percent
+2026-12-01    159.226239   158.317469   160.135010                           7.570760
+2027-01-01    160.130358   158.755366   161.505349                           7.498897
+2027-02-01    160.761981   158.966366   162.557596                           7.749317
+2027-03-01    161.648505   159.444719   163.852291                           7.765670
+2027-04-01    163.197461   160.586371   165.808551                           7.260901
+2027-05-01    164.894096   161.871293   167.916899                           6.686139
+2027-06-01    165.569412   162.127757   169.011068                           6.881036
+2027-07-01    166.280154   162.411003   170.149306                           7.139275
+2027-08-01    167.123482   162.817340   171.429623                           7.233546
+2027-09-01    167.954072   163.200972   172.707172                           7.339472
+2027-10-01    169.044645   163.834368   174.254921                           7.263192
+2027-11-01    169.986026   164.308250   175.663803                           7.383559
+
+Forecast intervals represent model-based uncertainty conditional on the selected specification and data. They do not include every possible source of economic or structural uncertainty.
+
+9. IMPORTANT LIMITATIONS
+- Historical values should be verified against original KNBS publications and metadata.
+- The sample contains fewer than 100 monthly observations.
+- Rolling validation folds overlap.
+- Model selection uncertainty is not fully represented by a single selected model.
+- CPI forecasts are not direct forecasts of every household's personal cost of living.
+- CPI index forecasts and annual inflation rates are different quantities.
+- Forecasts are not causal explanations of price changes.

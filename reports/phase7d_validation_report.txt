@@ -1,0 +1,93 @@
+================================================================================
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7D: FORECAST ROBUSTNESS & MODEL VALIDATION
+================================================================================
+
+Author: By Sir Silvester Ochieng
+
+1. DATA DESCRIPTION
+Observations: 94
+Start: February 2019
+End: November 2026
+
+2. ROLLING-ORIGIN VALIDATION DESIGN
+Initial training observations: 58
+Forecast horizon: 12 months
+Rolling step: 6 months
+Number of folds: 5
+
+3. ROLLING-ORIGIN MODEL PERFORMANCE
+                     Model  Successful_Folds  Average_Fold_MAE  Average_Fold_RMSE  Average_Fold_MAPE (%)  Average_Fold_Bias  Pooled_MAE  Pooled_RMSE  Pooled_MAPE (%)  Pooled_Bias
+  SARIMA(1,1,1)x(0,0,1,12)                 5          1.701376           2.056845               1.141729           1.249607    1.701376     2.401564         1.141729     1.249607
+            ARIMA(1, 1, 1)                 5          1.961240           2.327789               1.312312           1.171630    1.961240     2.840952         1.312312     1.171630
+            ARIMA(2, 1, 1)                 5          2.388662           2.702222               1.636358          -0.363215    2.388662     2.938960         1.636358    -0.363215
+            ARIMA(1, 1, 0)                 5          2.722325           3.260794               1.823215           2.341691    2.722325     3.770592         1.823215     2.341691
+            ARIMA(0, 1, 1)                 5          3.438989           4.031885               2.310891           3.369728    3.438989     4.404961         2.310891     3.369728
+         Naive Random Walk                 5          3.677767           4.262309               2.474801           3.677767    3.677767     4.581092         2.474801     3.677767
+Seasonal Naive (12 months)                 5          6.407767           6.528085               4.379017           6.407767    6.407767     6.654156         4.379017     6.407767
+
+4. BEST ROBUSTNESS MODEL
+Selected model: SARIMA(1,1,1)x(0,0,1,12)
+Selection criterion: Lowest average fold RMSE among models
+that successfully completed every validation fold.
+Average fold RMSE: 2.056845
+Average fold MAE: 1.701376
+Average fold MAPE: 1.141729%
+Average fold forecast bias: 1.249607
+
+5. ANNUAL INFLATION VALIDATION
+                     Model  Observations  Annual_Inflation_MAE  Annual_Inflation_RMSE  Annual_Inflation_MAPE (%)  Annual_Inflation_Bias
+  SARIMA(1,1,1)x(0,0,1,12)            60              1.200458               1.676818                  25.288520               0.866188
+            ARIMA(1, 1, 1)            60              1.381710               1.970973                  28.447888               0.800141
+            ARIMA(2, 1, 1)            60              1.711790               2.102382                  40.753775              -0.303658
+            ARIMA(1, 1, 0)            60              1.919207               2.618769                  39.499775               1.639011
+            ARIMA(0, 1, 1)            60              2.429842               3.071936                  50.737793               2.378321
+         Naive Random Walk            60              2.600257               3.198734                  55.239410               2.600257
+Seasonal Naive (12 months)            60              4.593763               4.754019                 100.000000               4.593763
+
+6. SEASONALITY INVESTIGATION
+ACF at lag 12 of first-differenced CPI: 0.293817
+The lag-12 autocorrelation is descriptive evidence only.
+It does not independently establish annual seasonality.
+Seasonal model performance must also be assessed out of sample.
+
+7. RESIDUAL DIAGNOSTICS
+Selected model: SARIMA(1,1,1)x(0,0,1,12)
+Residual mean: 0.570258
+Residual standard deviation: 11.515467
+      lb_stat  lb_pvalue
+12  14.547836    0.26710
+24  14.572737    0.93264
+
+8. NEXT 12 MONTHS FORECAST
+      Date  Forecast_CPI  Lower_95_CI  Upper_95_CI  Forecast_Annual_Inflation (%)           Selected_Model
+2026-12-01    159.226239   158.317469   160.135010                       7.570760 SARIMA(1,1,1)x(0,0,1,12)
+2027-01-01    160.130358   158.755366   161.505349                       7.498897 SARIMA(1,1,1)x(0,0,1,12)
+2027-02-01    160.761981   158.966366   162.557596                       7.749317 SARIMA(1,1,1)x(0,0,1,12)
+2027-03-01    161.648505   159.444719   163.852291                       7.765670 SARIMA(1,1,1)x(0,0,1,12)
+2027-04-01    163.197461   160.586371   165.808551                       7.260901 SARIMA(1,1,1)x(0,0,1,12)
+2027-05-01    164.894096   161.871293   167.916899                       6.686139 SARIMA(1,1,1)x(0,0,1,12)
+2027-06-01    165.569412   162.127757   169.011068                       6.881036 SARIMA(1,1,1)x(0,0,1,12)
+2027-07-01    166.280154   162.411003   170.149306                       7.139275 SARIMA(1,1,1)x(0,0,1,12)
+2027-08-01    167.123482   162.817340   171.429623                       7.233546 SARIMA(1,1,1)x(0,0,1,12)
+2027-09-01    167.954072   163.200972   172.707172                       7.339472 SARIMA(1,1,1)x(0,0,1,12)
+2027-10-01    169.044645   163.834368   174.254921                       7.263192 SARIMA(1,1,1)x(0,0,1,12)
+2027-11-01    169.986026   164.308250   175.663803                       7.383559 SARIMA(1,1,1)x(0,0,1,12)
+
+9. INTERPRETATION AND LIMITATIONS
+- Rolling-origin validation is stronger than relying on one holdout.
+- Forecast origins overlap, so fold errors are not independent.
+- The selected model is the best among the tested candidates.
+- A low RMSE does not prove that the model will remain accurate.
+- CPI forecasts do not identify the economic causes of inflation.
+- Structural changes and economic shocks can affect future accuracy.
+- Historical KNBS observations still require source-level verification.
+- The model forecasts are not official KNBS forecasts.
+
+10. CONCLUSION
+The selected model under the stated validation design is SARIMA(1,1,1)x(0,0,1,12).
+Its performance should be judged using the full fold results,
+benchmark comparisons, inflation accuracy and residual diagnostics.
+
+By Sir Silvester Ochieng
+================================================================================

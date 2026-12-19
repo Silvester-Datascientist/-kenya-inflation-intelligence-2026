@@ -1,0 +1,50 @@
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7B: HISTORICAL TREND AND STATIONARITY ANALYSIS
+======================================================================
+
+DATA COVERAGE
+Observations: 94
+Start: 2019-02-01
+End: 2026-11-01
+
+DESCRIPTIVE STATISTICS
+       CPI Index  Annual Inflation (%)  Monthly Inflation (%)
+count    94.0000               82.0000                93.0000
+mean    128.0272                5.9084                 0.4958
+std      16.9433                1.6940                 0.3803
+min     100.0000                2.7284                -0.3039
+25%     112.7750                4.5004                 0.2264
+50%     129.1400                5.7856                 0.4225
+75%     141.4475                6.8386                 0.7209
+max     158.2980                9.5912                 1.6897
+
+AUGMENTED DICKEY-FULLER RESULTS
+                 Series  ADF Statistic      P-value  Lags Used  Observations  Critical Value 1%  Critical Value 5%  Critical Value 10%                                                         Conclusion
+        CPI Index Level       0.824867 9.920271e-01          2            91          -3.504343          -2.893866           -2.584015 Fail to reject unit-root null: non-stationarity remains plausible.
+First Difference of CPI      -6.522839 1.031887e-08          1            91          -3.504343          -2.893866           -2.584015                   Reject unit-root null: evidence of stationarity.
+       Annual Inflation      -2.052572 2.640082e-01          3            78          -3.517114          -2.899375           -2.586955 Fail to reject unit-root null: non-stationarity remains plausible.
+      Monthly Inflation      -6.339501 2.777161e-08          1            91          -3.504343          -2.893866           -2.584015                   Reject unit-root null: evidence of stationarity.
+
+KPSS RESULTS
+                 Series  KPSS Statistic  P-value  Lags Used  Critical Value 5%                                              Conclusion
+        CPI Index Level        1.671118     0.01          5              0.463 Reject stationarity null: evidence of non-stationarity.
+First Difference of CPI        0.113932     0.10          2              0.463                       Fail to reject stationarity null.
+       Annual Inflation        0.272565     0.10          5              0.463                       Fail to reject stationarity null.
+      Monthly Inflation        0.133405     0.10          2              0.463                       Fail to reject stationarity null.
+
+INTERPRETATION GUIDANCE
+The ADF test has a unit-root null hypothesis. A p-value below 0.05 provides evidence against a unit root.
+The KPSS test has a stationarity null hypothesis. A p-value below 0.05 provides evidence against stationarity.
+
+Comparing both tests gives a more balanced assessment.
+Seasonal decomposition is descriptive and does not by itself prove that a seasonal pattern is statistically significant.
+
+The annual inflation series is calculated from CPI values 12 months apart. It is not an independent source of data.
+
+The CPI index level, monthly CPI change and annual inflation measure different things and must not be treated as interchangeable.
+
+Stationarity results depend on test specification and sample size. They should be interpreted alongside plots and economic context.
+
+A forecasting model must be evaluated using chronological training and testing periods, not only in-sample fit.
+
+By Sir Silvester Ochieng

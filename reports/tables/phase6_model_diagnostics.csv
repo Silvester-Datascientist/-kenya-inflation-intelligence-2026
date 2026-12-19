@@ -1,0 +1,5 @@
+Diagnostic,Statistic,P_Value
+Shapiro-Wilk normality test,0.9683060287630098,0.8732762362222539
+Breusch-Pagan heteroscedasticity test,0.2798667529443083,0.8694161570408606
+Durbin-Watson statistic,0.9936094466659646,
+Breusch-Godfrey serial correlation test,3.364220949088691,0.18598105327983444

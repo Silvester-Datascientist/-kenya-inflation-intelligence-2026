@@ -1,0 +1,91 @@
+===========================================================================
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7C: ARIMA TIME-SERIES FORECASTING REPORT
+===========================================================================
+
+Author: By Sir Silvester Ochieng
+
+1. STUDY PURPOSE
+This phase evaluates ARIMA models for forecasting the Kenyan CPI index.
+
+2. DATA
+Observations: 94
+Start date: February 2019
+End date: November 2026
+Training observations: 82
+Testing observations: 12
+
+3. VALIDATION APPROACH
+The final 12 observations were reserved as a chronological holdout.
+Models were fitted using the training period only.
+The holdout forecast was generated as a fixed-origin 12-month forecast.
+The test data was not used to fit the candidate models.
+
+4. MODEL COMPARISON
+                     Model Model Type      MAE     RMSE  MAPE (%)     Order        AIC        BIC
+            ARIMA(2, 1, 1)      ARIMA 3.339569 3.830804  2.150307 (2, 1, 1)  92.404214 101.882005
+            ARIMA(1, 1, 1)      ARIMA 4.625894 5.321582  2.977619 (1, 1, 1)  99.091850 106.200193
+            ARIMA(1, 1, 0)      ARIMA 5.826425 6.704491  3.750274 (1, 1, 0) 106.422193 111.186247
+            ARIMA(0, 1, 1)      ARIMA 6.296275 7.182327  4.054585 (0, 1, 1) 131.954431 136.693326
+         Naive Random Walk  Benchmark 6.354667 7.233569  4.092661       NaN        NaN        NaN
+Seasonal Naive (12 months)  Benchmark 8.590500 8.777779  5.575390       NaN        NaN        NaN
+
+5. SELECTED ARIMA MODEL
+Selected ARIMA: ARIMA(2, 1, 1)
+Selection criterion: Lowest holdout RMSE among successful ARIMA models.
+ARIMA holdout MAE: 3.339569
+ARIMA holdout RMSE: 3.830804
+ARIMA holdout MAPE: 2.150307%
+
+Best overall model: ARIMA(2, 1, 1)
+Best overall RMSE: 3.830804
+
+6. ANNUAL INFLATION FORECAST COMPARISON
+                     Model      MAE     RMSE   MAPE (%)
+            ARIMA(2, 1, 1) 2.291416 2.622731  35.622940
+            ARIMA(1, 1, 1) 3.173246 3.641379  49.318990
+            ARIMA(1, 1, 0) 3.996547 4.586784  62.186748
+            ARIMA(0, 1, 1) 4.319797 4.914618  67.560713
+         Naive Random Walk 4.360116 4.949872  68.274268
+Seasonal Naive (12 months) 5.917843 6.034891 100.000000
+
+7. RESIDUAL DIAGNOSTICS
+Ljung-Box lag: 12
+Ljung-Box p-value: 0.068827
+No statistically significant residual autocorrelation was detected at the selected Ljung-Box lag.
+
+8. FUTURE FORECAST
+Forecast horizon: 12 months
+Selected model: ARIMA(2, 1, 1)
+Confidence interval: 95%
+      Date  Forecast_CPI  Lower_95_CI  Upper_95_CI  Forecast_Annual_Inflation (%)          Model
+2026-12-01    159.007136   158.125667   159.888605                       7.422738 ARIMA(2, 1, 1)
+2027-01-01    159.720920   158.240675   161.201166                       7.224033 ARIMA(2, 1, 1)
+2027-02-01    160.437853   158.464759   162.410947                       7.532073 ARIMA(2, 1, 1)
+2027-03-01    161.157439   158.763576   163.551301                       7.438292 ARIMA(2, 1, 1)
+2027-04-01    161.879515   159.113960   164.645071                       6.394686 ARIMA(2, 1, 1)
+2027-05-01    162.604035   159.501235   165.706835                       5.204474 ARIMA(2, 1, 1)
+2027-06-01    163.330986   159.916072   166.745899                       5.436051 ARIMA(2, 1, 1)
+2027-07-01    164.060371   160.352364   167.768377                       5.709002 ARIMA(2, 1, 1)
+2027-08-01    164.792195   160.805953   168.778436                       5.737693 ARIMA(2, 1, 1)
+2027-09-01    165.526466   161.273905   169.779027                       5.787989 ARIMA(2, 1, 1)
+2027-10-01    166.263192   161.754070   170.772314                       5.498288 ARIMA(2, 1, 1)
+2027-11-01    167.002381   162.244831   171.759932                       5.498731 ARIMA(2, 1, 1)
+
+9. MODEL LIMITATIONS
+- Forecasts depend on the historical CPI series being accurate.
+- Historical source values still require KNBS source-level verification.
+- ARIMA captures patterns in the CPI series, not every economic cause.
+- Unexpected policy, weather, fuel or exchange-rate shocks can alter inflation.
+- Confidence intervals do not cover every possible structural change.
+- A model with the lowest holdout RMSE is not automatically the best
+  economic model or the most reliable long-term forecasting model.
+- This analysis is not an official KNBS forecast.
+
+10. CONCLUSION
+The selected ARIMA candidate was ARIMA(2, 1, 1).
+Its performance should be interpreted alongside the benchmarks,
+annual inflation accuracy and residual diagnostics.
+
+By Sir Silvester Ochieng
+===========================================================================

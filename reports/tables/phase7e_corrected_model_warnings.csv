@@ -1,0 +1,2 @@
+stage,fold,model,warning
+RESIDUAL_DIAGNOSTIC,FULL_SAMPLE,SARIMA_1_1_1_01112,"acorr_lm currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning."

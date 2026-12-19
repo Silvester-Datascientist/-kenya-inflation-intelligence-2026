@@ -1,0 +1,2 @@
+Test,CUSUM_Statistic,P_Value,Critical_1_percent,Critical_5_percent,Critical_10_percent,Decision_5_percent
+CUSUM of OLS residuals,0.645063496463736,0.7996159048716711,"(1, 1.63)","(5, 1.36)","(10, 1.22)",No significant instability detected

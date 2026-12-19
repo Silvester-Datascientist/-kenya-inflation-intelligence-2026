@@ -1,0 +1,59 @@
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+DATA CLEANING REPORT
+By Sir Silvester Ochieng Opondo
+The Cooperative University of Kenya
+
+============================================================
+
+DATASET: OVERALL_CPI
+Original rows: 13
+Original columns: 5
+Final rows: 13
+Final columns: 5
+Missing values: 0
+Completely duplicated rows: 0
+Potential outliers:
+  - overall_cpi: 0 potential outliers
+  - headline_inflation_yoy_pct: 0 potential outliers
+
+DATASET: DIVISIONS
+Original rows: 13
+Original columns: 7
+Final rows: 13
+Final columns: 7
+Missing values: 0
+Completely duplicated rows: 0
+Potential outliers:
+  - weight_pct: 1 potential outliers
+  - cpi_change_mom_pct: 2 potential outliers
+  - cpi_change_yoy_pct: 4 potential outliers
+
+DATASET: CORE_NONCORE
+Original rows: 13
+Original columns: 7
+Final rows: 13
+Final columns: 7
+Missing values: 0
+Completely duplicated rows: 0
+Potential outliers:
+  - core_index: 0 potential outliers
+  - core_inflation_yoy_pct: 0 potential outliers
+  - non_core_index: 0 potential outliers
+  - non_core_inflation_yoy_pct: 0 potential outliers
+
+DATASET: COMMODITIES
+Original rows: 22
+Original columns: 10
+Final rows: 22
+Final columns: 10
+Missing values: 0
+Completely duplicated rows: 0
+Potential outliers:
+  - average_price_nov2025_ksh: 4 potential outliers
+  - average_price_oct2026_ksh: 4 potential outliers
+  - average_price_nov2026_ksh: 4 potential outliers
+  - price_change_mom_pct: 1 potential outliers
+  - price_change_yoy_pct: 0 potential outliers
+
+============================================================
+END OF REPORT

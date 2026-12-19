@@ -1,0 +1,100 @@
+================================================================================
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+PHASE 7K: ECONOMIC DRIVER ANALYSIS
+================================================================================
+
+1. DATA OVERVIEW
+--------------------------------------------------------------------------------
+Number of CPI divisions: 13
+Number of selected commodities: 22
+Core/non-core monthly observations: 13
+Division expenditure weight total: 100.0002%
+
+2. DIVISION-LEVEL INFLATION
+--------------------------------------------------------------------------------
+Transport: weight=9.6468%; annual inflation=16.90%; monthly inflation=0.30%; weighted pressure proxy=1.6303 pp
+Food and Non-Alcoholic Beverages: weight=32.9094%; annual inflation=10.80%; monthly inflation=0.80%; weighted pressure proxy=3.5542 pp
+Housing, Water, Electricity, Gas and Other Fuels: weight=14.6124%; annual inflation=4.00%; monthly inflation=0.20%; weighted pressure proxy=0.5845 pp
+Recreation, Sport and Culture: weight=1.7219%; annual inflation=3.90%; monthly inflation=0.40%; weighted pressure proxy=0.0672 pp
+Restaurants and Accommodation Services: weight=8.0991%; annual inflation=3.30%; monthly inflation=0.40%; weighted pressure proxy=0.2673 pp
+Furnishings, Household Equipment and Routine Household Maintenance: weight=3.7372%; annual inflation=3.10%; monthly inflation=0.10%; weighted pressure proxy=0.1159 pp
+Education Services: weight=5.5620%; annual inflation=3.10%; monthly inflation=0.00%; weighted pressure proxy=0.1724 pp
+Personal Care, Social Protection and Miscellaneous Goods and Services: weight=4.4532%; annual inflation=2.90%; monthly inflation=0.20%; weighted pressure proxy=0.1291 pp
+Alcoholic Beverages, Tobacco and Narcotics: weight=3.3289%; annual inflation=2.90%; monthly inflation=0.20%; weighted pressure proxy=0.0965 pp
+Health: weight=2.9116%; annual inflation=2.80%; monthly inflation=0.10%; weighted pressure proxy=0.0815 pp
+Clothing and Footwear: weight=2.9914%; annual inflation=2.30%; monthly inflation=0.30%; weighted pressure proxy=0.0688 pp
+Insurance and Financial Services: weight=2.2423%; annual inflation=1.10%; monthly inflation=0.00%; weighted pressure proxy=0.0247 pp
+Information and Communication: weight=7.7840%; annual inflation=0.20%; monthly inflation=-0.60%; weighted pressure proxy=0.0156 pp
+
+Sum of division weighted pressure proxies: 6.8080 approximate percentage points.
+
+IMPORTANT: This is a simple weighted-rate approximation.
+It is not presented as the official KNBS contribution to headline
+inflation. Exact contributions require verification of the official
+aggregation methodology and compatible index and weight data.
+
+3. COMMODITY PRICE MOVEMENTS
+--------------------------------------------------------------------------------
+Kerosene/Paraffin (1 Litre): Nov 2025 KSh 155.96; Nov 2026 KSh 220.88; annual change=41.63%
+Potatoes (Irish) (1 Kg): Nov 2025 KSh 92.34; Nov 2026 KSh 123.66; annual change=33.92%
+Cabbages (1 Kg): Nov 2025 KSh 63.95; Nov 2026 KSh 84.94; annual change=32.82%
+Diesel (1 Litre): Nov 2025 KSh 172.64; Nov 2026 KSh 228.77; annual change=32.51%
+Tomatoes (1 Kg): Nov 2025 KSh 86.04; Nov 2026 KSh 110.58; annual change=28.52%
+Fresh packeted cow milk (500 Millilitre): Nov 2025 KSh 56.13; Nov 2026 KSh 69.00; annual change=22.93%
+Petrol (1 Litre): Nov 2025 KSh 185.59; Nov 2026 KSh 227.85; annual change=22.77%
+UHT - long life Milk (500 Millilitre): Nov 2025 KSh 55.30; Nov 2026 KSh 67.29; annual change=21.68%
+Beef - With Bones (1 Kg): Nov 2025 KSh 712.11; Nov 2026 KSh 791.94; annual change=11.21%
+Onion - Leeks and Bulbs (1 Kg): Nov 2025 KSh 111.37; Nov 2026 KSh 123.37; annual change=10.77%
+Yoghurt (500 Millilitre): Nov 2025 KSh 127.12; Nov 2026 KSh 140.36; annual change=10.42%
+Maize Flour - Loose (1 Kg): Nov 2025 KSh 74.14; Nov 2026 KSh 81.74; annual change=10.25%
+Wheat Flour - White (2 Kg): Nov 2025 KSh 171.30; Nov 2026 KSh 187.22; annual change=9.29%
+Maize Grain - Loose (1 Kg): Nov 2025 KSh 68.08; Nov 2026 KSh 72.97; annual change=7.18%
+Fortified Maize flour (2 Kg): Nov 2025 KSh 162.11; Nov 2026 KSh 173.25; annual change=6.87%
+Beans (1 Kg): Nov 2025 KSh 180.69; Nov 2026 KSh 190.45; annual change=5.40%
+Oranges (1 Kg): Nov 2025 KSh 118.86; Nov 2026 KSh 121.63; annual change=2.33%
+Mangoes (1 Kg): Nov 2025 KSh 156.48; Nov 2026 KSh 159.40; annual change=1.87%
+House rent - single room (1 Month): Nov 2025 KSh 4192.66; Nov 2026 KSh 4242.11; annual change=1.18%
+Electricity (200 kWh): Nov 2025 KSh 5676.22; Nov 2026 KSh 5630.56; annual change=-0.80%
+Electricity (50 kWh): Nov 2025 KSh 1293.82; Nov 2026 KSh 1282.41; annual change=-0.88%
+Sugar (1 Kg): Nov 2025 KSh 182.37; Nov 2026 KSh 162.74; annual change=-10.76%
+
+4. CORE AND NON-CORE INFLATION
+--------------------------------------------------------------------------------
+Latest reference month: November 2026
+Core annual inflation: 4.60%
+Non-core annual inflation: 15.50%
+Non-core minus core gap: 10.90 percentage points
+Descriptive correlation: 0.8239
+
+5. DATA QUALITY
+--------------------------------------------------------------------------------
+Checks passed: 7/7
+PASS: Division weights are positive - Minimum weight: 1.7219
+PASS: Division weights sum approximately to 100% - Observed total: 100.0002%
+PASS: Division inflation values are numeric - Rows: 13
+PASS: Commodity prices are positive - Checked all three reported price columns.
+PASS: Core and non-core indexes are positive - Rows: 13
+PASS: Core/non-core dates are unique - Rows: 13
+PASS: Commodity annual recalculations are finite - Calculated from reported average prices.
+
+6. INTERPRETATION AND LIMITATIONS
+--------------------------------------------------------------------------------
+- Division inflation rates describe price movements within divisions.
+- Division weights indicate relative importance in the CPI basket.
+- Weighted pressure proxies are approximate, not official contributions.
+- Selected commodity prices are not themselves CPI division weights.
+- Commodity price movements do not establish causation.
+- Core/non-core correlation is descriptive, not causal.
+- The divisions and commodity datasets describe November 2026.
+- The core/non-core dataset provides a monthly time series.
+- Results depend on the accuracy and coverage of the supplied KNBS data.
+
+7. CONCLUSION
+--------------------------------------------------------------------------------
+This phase examines how inflation differs across CPI divisions,
+selected commodities, and core/non-core components.
+It distinguishes the rate of price change from the relative
+importance of a division in the CPI basket.
+
+By Sir Silvester Ochieng
+================================================================================

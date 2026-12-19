@@ -1,0 +1,15 @@
+Check,Passed,Details
+Historical CPI dataset contains observations,True,Rows: 94
+Historical CPI dates are unique,True,Unique dates: 94
+Historical CPI values are positive,True,Minimum CPI: 100.000
+Historical dates are continuous monthly observations,True,Monthly observations: 94
+Historical CPI has no missing observations,True,Missing CPI: 0
+Division weights approximately total 100%,True,Weight total: 100.0002%
+Commodity dataset contains records,True,Commodity records: 22
+Commodity prices are positive,True,Checked November 2025 and November 2026 prices.
+Core and non-core data integrated,True,Core and non-core values joined to historical data.
+Forecast contains 12 monthly observations,True,Forecast observations: 12
+Forecast dates are unique and monthly,True,Forecast period: 2026-12-01 00:00:00 to 2027-11-01 00:00:00
+Forecast follows historical data,True,Historical ends 2026-11; forecast starts 2026-12
+Forecast confidence intervals are correctly ordered,True,Checked forecast CPI and 80%/95% interval ordering.
+Combined timeline contains observed and forecast records,True,Combined records: 106

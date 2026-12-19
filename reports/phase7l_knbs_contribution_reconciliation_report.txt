@@ -1,0 +1,95 @@
+==============================================================================
+PHASE 7L: KNBS CONTRIBUTION RECONCILIATION REPORT
+KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+==============================================================================
+
+Author: By Sir Silvester Ochieng
+Reference period: November 2026
+Source: KNBS Consumer Price Index and Inflation Report, November 2026
+Source table: Table 5 – Core and Non-Core Contributions
+
+1. OFFICIAL HEADLINE CONTRIBUTIONS
+------------------------------------------------------------------------------
+Headline inflation: 7.6%
+Core contribution: 4.7 percentage points
+Non-core contribution: 2.9 percentage points
+Core plus non-core: 7.6 pp
+
+2. DIVISION CONTRIBUTIONS
+------------------------------------------------------------------------------
+Number of matched divisions: 13
+Sum of displayed division totals: 7.5 pp
+
+Largest official division contributions:
+- Food and Non-Alcoholic Beverages: 3.4 pp
+- Transport: 1.7 pp
+- Housing, Water, Electricity, Gas and Other Fuels: 0.6 pp
+- Restaurants and Accommodation Services: 0.3 pp
+- Furnishings, Household Equipment and Routine Household Maintenance: 0.3 pp
+
+3. CORE AND NON-CORE ANNUAL INFLATION
+------------------------------------------------------------------------------
+Observed core annual inflation: 4.60%
+Observed non-core annual inflation: 15.50%
+Official core annual inflation: 4.6%
+Official non-core annual inflation: 15.5%
+Core/non-core annual inflation gap: 10.90 percentage points
+
+4. WEIGHTED PRESSURE PROXY
+------------------------------------------------------------------------------
+Sum of simplified weighted-rate proxies: 6.8080 pp
+
+The proxy is calculated as:
+Division expenditure weight (%) x annual division inflation (%) / 100.
+
+This is a simplified analytical proxy. It is NOT the official KNBS
+contribution calculation and must not be presented as such.
+
+5. ROUNDING AND RECONCILIATION
+------------------------------------------------------------------------------
+Displayed division totals: 7.5 pp
+Published headline: 7.6 pp
+Displayed core rows: 4.7 pp
+Published core total: 4.7 pp
+Displayed non-core rows: 3.0 pp
+Published non-core total: 2.9 pp
+
+The published contribution values are rounded to one decimal place.
+Therefore, displayed component sums may differ from published totals.
+A dash in the source table means no separate contribution is displayed;
+it should not automatically be interpreted as an exact zero.
+
+6. DATA AUDIT RESULTS
+------------------------------------------------------------------------------
+[PASS] Division weights sum approximately to 100%: Observed weight total: 100.0002%
+[PASS] All 13 divisions matched official Table 5: Matched divisions: 13
+[PASS] Official core plus non-core equals headline: 4.7 + 2.9 = 7.6
+[PASS] Published division totals reconcile within rounding tolerance: Displayed rows: 7.5 pp; headline: 7.6 pp
+[PASS] Official core rows reconcile within rounding tolerance: Core rows: 4.7 pp; published core total: 4.7 pp
+[PASS] Official non-core rows reconcile within rounding tolerance: Non-core rows: 3.0 pp; published non-core total: 2.9 pp
+[PASS] Core/non-core annual rates match November 2026: Core=4.60%; Non-core=15.50%
+
+Audit checks passed: 7/7
+
+7. METHODOLOGICAL LIMITATIONS
+------------------------------------------------------------------------------
+- Published contributions are rounded.
+- Unrounded KNBS contribution figures were not available in this table.
+- The simplified weighted-rate proxy is not an official contribution.
+- Rounded component figures cannot exactly reconstruct all published totals.
+- These findings describe November 2026 and should not be generalised
+  automatically to other months.
+
+8. CONCLUSION
+------------------------------------------------------------------------------
+The official KNBS report attributes 4.7 percentage points of headline
+inflation to core components and 2.9 percentage points to non-core
+components, giving the published headline contribution of 7.6 points.
+Food and non-alcoholic beverages have the largest displayed division
+contribution at 3.4 percentage points.
+
+The reconciliation preserves the official published values and
+explicitly accounts for rounding differences.
+
+By Sir Silvester Ochieng
+==============================================================================

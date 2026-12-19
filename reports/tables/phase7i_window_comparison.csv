@@ -1,0 +1,3 @@
+Model,Expanding_Average_RMSE,Rolling_Average_RMSE,Rolling_RMSE_Improvement_percent,Preferred_Window
+Selected SARIMA,2.056844901524582,2.121893811135802,-3.162557836179302,Expanding
+"ARIMA(1,1,1)",2.327789069973277,2.278660597025353,2.1105208191603024,Rolling

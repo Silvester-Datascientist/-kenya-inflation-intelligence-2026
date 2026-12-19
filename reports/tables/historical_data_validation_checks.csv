@@ -1,0 +1,10 @@
+Check,Status,Details
+Expected observation count,PASS,Found 94 rows; expected 94.
+Monthly date continuity,PASS,Missing months: 0; unexpected months: 0.
+No duplicate dates,PASS,Duplicate dates: 0.
+No missing dates,PASS,Missing date values: 0.
+No missing CPI index values,PASS,Missing CPI values: 0.
+Positive CPI index values,PASS,CPI index values must be positive.
+Single national overall CPI series,PASS,"Checks consistency of series, category and region."
+Monthly inflation calculation,PASS,Downloaded monthly changes compared with percentage changes calculated from CPI.
+Annual inflation calculation,PASS,Downloaded annual changes compared with 12-month percentage changes calculated from CPI.
