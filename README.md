@@ -1,4 +1,16 @@
 ﻿# KENYA COST OF LIVING & INFLATION INTELLIGENCE SYSTEM
+## 🚀 Live Dashboard
+
+Explore the deployed Kenya Inflation Intelligence System:
+
+[![Open Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kenya-inflation-intelligence-2026.streamlit.app/)
+
+**Live Application:** https://kenya-inflation-intelligence-2026.streamlit.app/
+
+The dashboard presents statistical analysis, inflation trends,
+economic modelling and predictive analytics for Kenya (2019–2026).
+
+---
 
 **Statistical Analysis, Economic Modelling and Predictive Analytics (2019–2026)**
 
